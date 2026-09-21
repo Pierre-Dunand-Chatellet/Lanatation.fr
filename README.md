@@ -1,5 +1,7 @@
 # Lanatation.fr
 
+![Aperçu du projet](apercu.jpg)
+
 Mon tout premier site, fait à 13 ans, sur la natation. Il est gardé en ligne tel quel :
 il montre d'où je pars.
 
