@@ -2,12 +2,12 @@
 
 ![Aperçu du projet](apercu.jpg)
 
-Mon tout premier site, fait à 13 ans, sur la natation. Il est gardé en ligne tel quel :
+Mon tout premier site, fait en 2024, sur la natation. Il est gardé en ligne tel quel :
 il montre d'où je pars.
 
 En ligne : https://dunandchatellet.fr/Lanatation.fr/index.html
 
-Sa refonte complète, sept ans plus tard, est un autre projet :
+Sa refonte complète, deux ans plus tard, est un autre projet :
 [Coulée](https://github.com/Pierre-Dunand-Chatellet/Coulee).
 
 ## Contenu
